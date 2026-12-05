@@ -1,0 +1,11 @@
+
+services:
+  - type: web
+    name: jupyter-notebook
+    runtime: docker
+    plan: free
+    healthCheckPath: /login
+    envVars:
+      - key: PORT
+        value: 10000
+        
